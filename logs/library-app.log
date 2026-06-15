@@ -1,0 +1,13 @@
+[2026-06-15 07:19:58.945] [INFO] [com.example.library.BookControllerTest] - Starting BookControllerTest using Java 23.0.2 with PID 26604 (started by LEGION in C:\hoccode\Wed_Service\Baithuchanh\baikiemtra-session13)
+[2026-06-15 07:19:58.945] [DEBUG] [com.example.library.BookControllerTest] - Running with Spring Boot v3.4.1, Spring v6.2.1
+[2026-06-15 07:19:58.945] [INFO] [com.example.library.BookControllerTest] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:20:01.914] [INFO] [org.springframework.boot.test.mock.web.SpringBootMockServletContext] - Initializing Spring TestDispatcherServlet ''
+[2026-06-15 07:20:01.922] [INFO] [org.springframework.test.web.servlet.TestDispatcherServlet] - Initializing Servlet ''
+[2026-06-15 07:20:01.923] [INFO] [org.springframework.test.web.servlet.TestDispatcherServlet] - Completed initialization in 1 ms
+[2026-06-15 07:20:01.993] [INFO] [com.example.library.BookControllerTest] - Started BookControllerTest in 3.611 seconds (process running for 5.464)
+[2026-06-15 07:20:02.647] [DEBUG] [com.example.library.service.BookService] - Entering getBookById method with id: 99
+[2026-06-15 07:20:02.649] [ERROR] [com.example.library.service.BookService] - Error: Book not found with id: 99
+[2026-06-15 07:20:02.653] [DEBUG] [com.example.library.service.BookService] - Entering getAllBooks method
+[2026-06-15 07:20:02.653] [INFO] [com.example.library.service.BookService] - Successfully retrieved 2 books
+[2026-06-15 07:20:02.662] [DEBUG] [com.example.library.service.BookService] - Entering getBookById method with id: 1
+[2026-06-15 07:20:02.663] [INFO] [com.example.library.service.BookService] - Successfully retrieved book: Book(id=1, title=Book One, author=Author A, category=Category X, quantity=10)
